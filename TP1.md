@@ -12,9 +12,11 @@ Après connexion a Proxmox voici notre interface
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/6169e048-2b70-428a-bd1e-edc4a3e3a9b0" />
 
--setup des interfaces
+-Assignement des interfaces
 
 <img width="1310" alt="image" src="https://github.com/user-attachments/assets/99e863ad-8ec6-4df6-bd18-96c2d71ffe9b" />
+
+-
 
 
 
