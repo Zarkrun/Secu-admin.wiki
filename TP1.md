@@ -16,7 +16,55 @@ Après connexion a Proxmox voici notre interface
 
 <img width="1310" alt="image" src="https://github.com/user-attachments/assets/99e863ad-8ec6-4df6-bd18-96c2d71ffe9b" />
 
--
+-On donne l'ip a l'interface LAN puis a l'interface WAN
+
+Wan:
+
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/7df9832f-f7d6-414b-a1d0-3e830f7e18a3" />
+
+Lan:
+
+<img width="723" alt="image" src="https://github.com/user-attachments/assets/a14b884d-37a1-4680-bcb1-b9b667696354" />
+
+On se connecte au jump server 
+
+step1:
+
+<img width="805" alt="image" src="https://github.com/user-attachments/assets/ae0b876f-8726-4866-a13b-aedae8562d29" />
+
+step2:
+
+<img width="2272" alt="image" src="https://github.com/user-attachments/assets/669e94f4-e983-431b-84ed-241f58dadf44" />
+
+-On se connecte au ?serveur? psfense avec l'ip 172.31.80.213 qui avait été defini en haut
+
+<img width="1665" alt="image" src="https://github.com/user-attachments/assets/66ebea06-a26c-42a8-aae4-38bc1cf94f40" />
+
+-Création d'une nouvelle vlan 130
+
+<img width="2320" alt="image" src="https://github.com/user-attachments/assets/8a315fb1-b84c-420f-ac96-56f3ec11936a" />
+
+-Assignement de la vlan a OPT2
+
+<img width="2268" alt="image" src="https://github.com/user-attachments/assets/594432d9-2f77-4e8c-afc9-6ab128417538" />
+
+-On l'active et on lui donne une ip statique 10.13.0.2
+
+<img width="1193" alt="image" src="https://github.com/user-attachments/assets/7904368c-9a39-4e45-a728-5cbd96d6e4fc" />
+
+-On lui donne rule any/any
+
+<img width="2277" alt="image" src="https://github.com/user-attachments/assets/2a40792c-60c9-4fdb-832c-c32a51b92c0b" />
+
+
+
+
+
+
+
+
+
+
 
 
 
