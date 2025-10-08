@@ -56,6 +56,21 @@ step2:
 
 <img width="2277" alt="image" src="https://github.com/user-attachments/assets/2a40792c-60c9-4fdb-832c-c32a51b92c0b" />
 
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/c2dc4cb8-2c8f-4711-a3b9-648b054a91f5" />
+
+-Setup DHCP KHEA ps : ( Il faut vérifier si le dhcp pool est bon ) 
+
+<img width="1584" alt="image" src="https://github.com/user-attachments/assets/93355646-a133-4e27-a198-c0ded2706b76" />
+
+#Test
+
+Depuis la console pfsense on essaie de ping internet
+
+
+
+
+
+
 
 
 
