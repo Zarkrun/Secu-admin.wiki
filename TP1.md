@@ -76,6 +76,11 @@ Installaer VM1013
 
 <img width="2674" alt="image" src="https://github.com/user-attachments/assets/c4eea0bf-9d5a-4768-91d9-94a5e8fac7f5" />
 
+<img width="2684" alt="image" src="https://github.com/user-attachments/assets/a6183369-acf7-4974-b854-2dd11ddbcf5f" />
+
+<img width="2316" alt="image" src="https://github.com/user-attachments/assets/fef232ce-ae90-4a3f-b1b2-f3056ad25cd1" />
+
+<img width="2343" alt="image" src="https://github.com/user-attachments/assets/0ca31df4-a886-485d-a1b1-136041432ba4" />
 
 
 
