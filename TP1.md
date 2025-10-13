@@ -64,7 +64,23 @@ step2:
 
 #Test
 
-Depuis la console pfsense on essaie de ping internet
+Depuis la console pfsense, on rentre dans le ?shell? et on essaie de ping internet
+
+ping google
+
+<img width="1852" alt="image" src="https://github.com/user-attachments/assets/37305640-5dae-4736-b339-554550b7706f" />
+
+<img width="1840" alt="image" src="https://github.com/user-attachments/assets/7b028fac-0464-4a95-a1b5-8d70bb8e0693" />
+
+Installaer VM1013
+
+<img width="2674" alt="image" src="https://github.com/user-attachments/assets/c4eea0bf-9d5a-4768-91d9-94a5e8fac7f5" />
+
+
+
+
+
+
 
 
 
