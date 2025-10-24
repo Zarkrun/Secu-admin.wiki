@@ -17,47 +17,51 @@ En premier lieu on a changé le mot de passe :
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/349cd0bb-1cae-4353-9a4e-552e508d333b" />
 
-# 1.2 launching and configuring the PFsense VM
+# 1.2. launching and configuring the PFsense VM
 
 On lance la vm PFsense (fwns1301) depuis Proxmox et on rentre dans la console pour commencer les configurations :
-On le configure avec une interface **STATIQUE**, **sans VLAN Tagging**, une ip **172.31.90.13/24**, une default gateway et un dhcp server **172.31.90.254**
+
+- On le configure avec une interface **STATIQUE**, **sans VLAN Tagging**, une ip **172.31.90.13/24**, une default gateway et un dhcp server **172.31.90.254**
 
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/6169e048-2b70-428a-bd1e-edc4a3e3a9b0" />
 
-- On Assignement des interfaces
+
+- On assigne le nom des interfaces, vtnet0 => WAN et vtnet1 => LAN
 
 <img width="1310" alt="image" src="https://github.com/user-attachments/assets/99e863ad-8ec6-4df6-bd18-96c2d71ffe9b" />
 
--On donne l'ip a l'interface LAN puis a l'interface WAN
+- On donne l'ip aux interfaces LAN et WAN
 
-Wan:
+Wan: **172.31.90.13/24**
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/7df9832f-f7d6-414b-a1d0-3e830f7e18a3" />
 
-Lan:
+Lan: **172.31.80.213/24**
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/a14b884d-37a1-4680-bcb1-b9b667696354" />
 
-On se connecte au jump server 
+# 1.3. Connecting to the Ephec jump server
 
-step1:
+On se connecte a distance au jump server => **193.190.65.82:33893**
 
 <img width="805" alt="image" src="https://github.com/user-attachments/assets/ae0b876f-8726-4866-a13b-aedae8562d29" />
 
-step2:
+Puis on rentre notre login
 
 <img width="2272" alt="image" src="https://github.com/user-attachments/assets/669e94f4-e983-431b-84ed-241f58dadf44" />
 
--On se connecte au ?serveur? psfense avec l'ip 172.31.80.213 qui avait été defini en haut
+## 2. Configuration du firewall PFsense
+
+On se connecte au serveur web psfense avec l'ip 172.31.80.213 qu'on avait défini pendant la configuration
 
 <img width="1665" alt="image" src="https://github.com/user-attachments/assets/66ebea06-a26c-42a8-aae4-38bc1cf94f40" />
 
--Création d'une nouvelle vlan 130
+Dans Interfaces > Assignments > VLANs : on crée d'une nouvelle vlan 130 qu'on attache au VMNet(OPT1)
 
 <img width="2320" alt="image" src="https://github.com/user-attachments/assets/8a315fb1-b84c-420f-ac96-56f3ec11936a" />
 
--Assignement de la vlan a OPT2
+After this we go back Interfaces > Assignments and we add the new interface
 
 <img width="2268" alt="image" src="https://github.com/user-attachments/assets/594432d9-2f77-4e8c-afc9-6ab128417538" />
 
