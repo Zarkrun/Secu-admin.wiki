@@ -1,18 +1,31 @@
-## 1. Setup compte proxmox et vm psfence
-Après connexion a Proxmox voici notre interface
+# 0. Network Diagram 
+
+Here is a network diagram of our current infrastructure.
+<img width="1452" alt="image" src="https://github.com/user-attachments/assets/4191bba0-80d6-40bb-b7df-a4f2f5f120d9" />
+
+
+# 1. Setting up Proxmox And Pfsense
+### 1.1 Connection to Proxmox
+Our proxmox website can be accessed with the url : _https://hyp-01.lab.ephec-ti.be_
+
+After login in here is the interface we're introduce to :
 
 <img width="2880" alt="image" src="https://github.com/user-attachments/assets/3c37f80a-eb04-4399-a612-2c16a1681c49" />
 
 
--Changer le mot de passe Proxmox
+En premier lieu on a changé le mot de passe :
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/349cd0bb-1cae-4353-9a4e-552e508d333b" />
 
--configurer le wan de pfsence
+# 1.2 launching and configuring the PFsense VM
+
+On lance la vm PFsense (fwns1301) depuis Proxmox et on rentre dans la console pour commencer les configurations :
+On le configure avec une interface **STATIQUE**, **sans VLAN Tagging**, une ip **172.31.90.13/24**, une default gateway et un dhcp server **172.31.90.254**
+
 
 <img width="723" alt="image" src="https://github.com/user-attachments/assets/6169e048-2b70-428a-bd1e-edc4a3e3a9b0" />
 
--Assignement des interfaces
+- On Assignement des interfaces
 
 <img width="1310" alt="image" src="https://github.com/user-attachments/assets/99e863ad-8ec6-4df6-bd18-96c2d71ffe9b" />
 
