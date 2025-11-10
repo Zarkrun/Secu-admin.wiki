@@ -1,5 +1,9 @@
+
+
 Gaylor Lamand
+
 Charles Robert
+
 Hippolyte Amory
 
 # 0. Network Diagram 
