@@ -1,3 +1,7 @@
+Gaylor Lamand
+Charles Robert
+Hippolyte Amory
+
 # 0. Network Diagram 
 
 Here is a network diagram of our current infrastructure.
