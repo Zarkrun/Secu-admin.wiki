@@ -1,3 +1,9 @@
+Gaylor Lamand
+
+Charles Robert
+
+Hippolyte Amory
+
 # Lab 2 – Proxmox Cluster and Shared Storage
 
 ## 1. Second Hypervisor Installation  
