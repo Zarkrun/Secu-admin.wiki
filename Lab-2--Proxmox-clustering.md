@@ -32,7 +32,7 @@ In Datacenter > Options > Migration Settings, we set the migration network subne
 <!-- Screenshot suggestion: Migration Settings screen showing configured subnet -->
 
 ## 6. Configure Shared SAN Storage  
-We add shared iSCSI storage under Datacenter > Storage > Add > iSCSI, using the SAN storage portal IP 0.250.0.130. We set this storage to be accessible by all nodes and select the LUN corresponding to our group.  
+We add shared iSCSI storage under Datacenter > Storage > Add > iSCSI, using the SAN storage portal IP 10.250.0.130 We set this storage to be accessible by all nodes and select the LUN corresponding to our group.  
 We add a logical volume manager (LVM) storage on top of the iSCSI storage, assigning the correct volume group, enabling "Shared" access, and applying to all nodes.
 
 This will allow both nodes to share VM disk storage and enable live migration without disk copying.  
