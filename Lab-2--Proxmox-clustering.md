@@ -12,8 +12,8 @@ The second Proxmox hypervisor is installed on hyp-03, following the same procedu
 
 ## 2. Network Configuration on hyp-03  
 We create the bridge for the migration :
-- `san` bridge with IP xxx.xxx.xxx.xxx/24, MTU set to 9000, connected to the SAN network interface.
-- `migration` bridge with IP xxx.xxx.xxx.xxx/24, connected to the migration network interface.
+- `san` bridge with IP 10.250.0.13/24, MTU set to 9000, connected to the SAN network interface.
+- `migration` bridge with IP 10.250.0.13/24, connected to the migration network interface.
 - `vmNet` bridge without an IP address, VLAN aware enabled, connected to the VM network interface.
 
 
