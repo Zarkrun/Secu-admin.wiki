@@ -60,5 +60,10 @@ A second Windows Server 2025 VM was deployed to act as the client machine and co
 To integrate this client into the ```groupe-13.lab domain```, its network settings were adjusted so that the domain controller at ```10.13.1.1``` served as the primary DNS server. The domain join was then performed through the System Properties menu Change, using the credentials of a domain administrator. Once the system rebooted, the client successfully joined the domain.
 
 # 5. Group Policy Objects (GPO)
+We first create a GPO in the ```Group Policy Management Terminal``` : 
+- name : Unified Domain Policy
+- root domain : groupe-13.lab.
 
+Then we enable ```Password must meet complexity requirements```, and set the ```Minimum password length``` to 15 characters
 
+We will authorize RDP access for the "Students" group, allowing them to connect remotely by granting them the right to log on through ```Remote Desktop Services``` and Authorize the RDP trafic on ```port 3389```.
