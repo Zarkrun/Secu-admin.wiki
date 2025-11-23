@@ -17,3 +17,6 @@ We will now create the new VLAN subnets :
 
 These VLANs are configured on both pfSense and Proxmox, with DHCP enabled and an ```allow any any``` firewall rule in place
 
+# 2. Windows VM installations 
+
+
