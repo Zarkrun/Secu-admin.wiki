@@ -1,17 +1,19 @@
-
-
 Gaylor Lamand
 
 Charles Robert
 
 Hippolyte Amory
 
-
-We wiped the existing ZFS storage from the Disk tab.
-We resolved the storage issue by removing the old ZFS space on the two disks and creating a new Directory-type storage space on each hypervisor and at the Datacenter level.
+# 1. Prerequisite
+We resolved the storage issue by wiping and removing the previous ZFS pool from both disks, and then creating new directory-type storage on each hypervisor as well as at the datacenter level.”
 
 <img width="327" height="226" alt="image" src="https://github.com/user-attachments/assets/82689b13-a7d0-4ae8-a52c-ef9dfa8e1597" />
 
 
-We will now create the new VLAN subnets
+We will now create the new VLAN subnets :
+
+- Vlan 131 : ```10.13.1.0/24```
+- Vlan 132 : ```10.13.2.0/24```
+
+These VLANs are configured on both pfSense and Proxmox, with DHCP enabled and an ```allow any any``` firewall rule in place
 
