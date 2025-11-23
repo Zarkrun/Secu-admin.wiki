@@ -54,5 +54,8 @@ Once the roles were installed, the server was promoted to a domain controller. T
 
 The Active Directory Users and Computers (ADUC) console was used to organize the basic structure of the domain. Three Organizational Units ```AD_users```, ```AD_groups```, and ```AD_computers``` were created at the root of the domain. A new user named "Marc" was added to the ```AD_users OU```, and a new security group called students was created in the ```AD_groups OU```. Finally, the user "Marc" was added as a member of the students group.
 
+# 4. Client Workstation Deployment and Domain Integration
 
+A second Windows Server 2025 VM was deployed to act as the client machine and connected to ```VLAN 132```. Its installation and ```VirtIO``` driver setup were carried out in the same way as on the server.
+To integrate this client into the ```groupe-13.lab domain```, its network settings were adjusted so that the domain controller at ```10.13.1.1``` served as the primary DNS server. The domain join was then performed through the System Properties menu Change, using the credentials of a domain administrator. Once the system rebooted, the client successfully joined the domain.
 
