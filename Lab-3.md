@@ -29,6 +29,27 @@ We will create two new VMs using these configuration :
 - Disk : 50GB (virtio-scsi-single)
 - Network: VirtIO - VLAN 131
 
+We had to install the driver in order to detect the disk. The network (```NetKVM```) and memory management (```Balloon```) drivers were also installed.
+
+### 2.1 Server configuration
+
+For the server configuration, we changed the computer name (```dcss1301```) and assigned a static IP address :
+- IP : ```10.13.1.1```
+- Mask : ```255.255.255.0```
+- gateway: ```10.13.1.254```
+- DNS : ```10.13.1.254```
+
+We used Windows Update to install the System updates and the missing drivers were installed through the Device Manager using the ```VirtIO ISO```.
+
+We add the following role with the ```Server Manager```
+
+- Active Directory Domain Services (AD DS)
+- File Server
+- DHCP Server
+- DNS Server
+
+Once the roles were installed, the server was promoted to a domain controller. The ‘Add a new forest’ option was selected, and the root domain name (FQDN) was set to groupe-13.lab. The forest functional level was kept at Windows Server 2025, and a DSRM (Directory Services Restore Mode) password was configured. All other settings, including the NetBIOS name and file paths, were left at their default values
+
 
 
 
