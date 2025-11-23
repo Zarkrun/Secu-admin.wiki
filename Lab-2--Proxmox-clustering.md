@@ -24,11 +24,11 @@ We modify `/etc/apt/sources.list.d/pve-enterprise.list` on hyp-03 to disable the
 <!-- Screenshot suggestion: Edited repository list file; terminal output from apt update and upgrade -->
 
 ## 4. Create the Cluster on hyp-03  
-On hyp-03, we go to Datacenter > Cluster and create the cluster. We name it `cluster-13` to match our group number. We use the migration bridge as the cluster network. We save the Join Information for adding cluster nodes later if needed.  
+On hyp-13, we go to Datacenter > Cluster and create the cluster. We name it `cluster-13` to match our group number. We use the migration bridge as the cluster network. We save the Join Information for adding cluster nodes later if needed.  
 <!-- Screenshot suggestion: "Create Cluster" dialogue filled with cluster name and network -->
 
 ## 5. Configure the Migration Network  
-In Datacenter > Options > Migration Settings, we set the migration network subnet to xxx.xxx.xxx.xxx/24 to segregate live migration traffic from other management traffic.  
+In Datacenter > Options > Migration Settings, we set the migration network subnet to 10.250.0.213/24 to segregate live migration traffic from other management traffic.  
 <!-- Screenshot suggestion: Migration Settings screen showing configured subnet -->
 
 ## 6. Configure Shared SAN Storage  
