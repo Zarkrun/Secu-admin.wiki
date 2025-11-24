@@ -58,7 +58,7 @@ Once the roles were installed, the server was promoted to a domain controller. T
 
 # 3. Managing AD with the ADUC Console
 
-The Active Directory Users and Computers (ADUC) console was used to organize the basic structure of the domain. Three Organizational Units ```AD_users```, ```AD_groups```, and ```AD_computers``` were created at the root of the domain. A new user named "Marc" was added to the ```AD_users OU```, and a new security group called students was created in the ```AD_groups OU```. Finally, the user "charles" was added as a member of the students group.
+The Active Directory Users and Computers (ADUC) console was used to organize the basic structure of the domain. Three Organizational Units ```Utilisateurs```, ```Groups```, and ```Ordinateurs``` were created at the root of the domain. A new user named "charles" was added to the ```Utilisateurs```, and a new security group called students was created in the ```Groups```. Finally, the user "charles" was added as a member of the students group.
 
 <img width="813" alt="image" src="https://github.com/user-attachments/assets/dde5a33f-6952-4d72-bad7-6da10f4d041a" />
 
