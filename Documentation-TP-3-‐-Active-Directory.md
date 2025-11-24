@@ -48,7 +48,13 @@ We add the following role with the ```Server Manager```
 - DHCP Server
 - DNS Server
 
-Once the roles were installed, the server was promoted to a domain controller. The ‘Add a new forest’ option was selected, and the root domain name (FQDN) was set to groupe-13.lab. The forest functional level was kept at Windows Server 2025, and a DSRM (Directory Services Restore Mode) password was configured. All other settings, including the NetBIOS name and file paths, were left at their default values
+Once the roles were installed, the server was promoted to a domain controller. The ‘Add a new forest’ option was selected, and the root domain name (FQDN) was set to ```groupe-13.lab``` The forest functional level was kept at Windows Server 2025, and a DSRM (Directory Services Restore Mode) password was configured. All other settings, including the NetBIOS name and file paths, were left at their default values
+
+<img width="1695" alt="image" src="https://github.com/user-attachments/assets/3d0cb6c9-f24f-4ff5-834c-280682e7f8e0" />
+
+<img width="1034" alt="image" src="https://github.com/user-attachments/assets/7411edf6-98e7-45bf-b0db-4416cfe0d57b" />
+
+
 
 # 3. Managing AD with the ADUC Console
 
