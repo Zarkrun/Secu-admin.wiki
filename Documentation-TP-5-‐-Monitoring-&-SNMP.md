@@ -24,7 +24,7 @@ then add this line ```rocommunity public <IP_LibreNMS>```
 
 Save the file and restart the service : ```systemctl restart snmpd```
 
-# 3. 
+# 3. pfSense Firewall Configuration
 
 Since LibreNMS is behind pfSense, you must allow monitoring traffic to reach the Proxmox nodes.
 
